@@ -1,0 +1,279 @@
+{
+  "_meta": {
+    "bone_axes": "neck/head/eyes: +X = up (tilt back / look up); head yaw = local +Y, eye yaw = local +Z, + = toward +X (character left); jaw: +X = open; rotation_mode XYZ",
+    "jaw_open_deg": 10.94,
+    "jaw": "The jaw is driven ONLY by the jawOpen morph (R23): apply shapes.jawOpen to every mesh that has a jawOpen morph (Head, Teeth.Lower, Tongue) with the same value. Never rotate the jaw bone.",
+    "shapes": "Only non-zero morphs are listed; every other morph is 0 in that preset.",
+    "bones": "head = [pitch, yaw, roll] deg -> Blender pose rotation_euler (X, Y, Z); eye.L / eye.R = [pitch, yaw] deg -> rotation_euler (X, 0, Z). +pitch = up, +yaw = toward +X (character left), +roll = top of the head toward +X. Blender Euler 'XYZ' == three.js Euler order 'ZYX'. Mouse-follow is added on top.",
+    "preview": {
+      "fps": 24,
+      "hold_frames": 24.0,
+      "blend_frames": 9.6,
+      "order": [
+        "neutral",
+        "smile",
+        "laugh",
+        "surprised",
+        "skeptical",
+        "angry",
+        "sad",
+        "wink",
+        "thinking",
+        "pout",
+        "neutral"
+      ],
+      "hold_start_frames": [
+        1.0,
+        34.6,
+        68.2,
+        101.8,
+        135.4,
+        169.0,
+        202.6,
+        236.2,
+        269.8,
+        303.4,
+        337.0
+      ],
+      "frame_end": 361
+    }
+  },
+  "neutral": {
+    "shapes": {},
+    "bones": {
+      "head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eye.L": [
+        0.0,
+        0.0
+      ],
+      "eye.R": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "smile": {
+    "shapes": {
+      "mouthSmileLeft": 1.0,
+      "mouthSmileRight": 1.0,
+      "jawOpen": 0.12,
+      "eyeSquintLeft": 0.3,
+      "eyeSquintRight": 0.3,
+      "cheekPuff": 0.2
+    },
+    "bones": {
+      "head": [
+        1.0,
+        0.0,
+        2.0
+      ],
+      "eye.L": [
+        0.0,
+        0.0
+      ],
+      "eye.R": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "laugh": {
+    "shapes": {
+      "mouthSmileLeft": 1.0,
+      "mouthSmileRight": 1.0,
+      "jawOpen": 0.45,
+      "eyeSquintLeft": 0.6,
+      "eyeSquintRight": 0.6,
+      "browInnerUp": 0.3
+    },
+    "bones": {
+      "head": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "eye.L": [
+        0.0,
+        0.0
+      ],
+      "eye.R": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "surprised": {
+    "shapes": {
+      "eyeWideLeft": 1.0,
+      "eyeWideRight": 1.0,
+      "browInnerUp": 0.6,
+      "browOuterUpLeft": 1.0,
+      "browOuterUpRight": 1.0,
+      "jawOpen": 0.55,
+      "mouthPucker": 0.8
+    },
+    "bones": {
+      "head": [
+        3.0,
+        0.0,
+        0.0
+      ],
+      "eye.L": [
+        0.0,
+        0.0
+      ],
+      "eye.R": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "skeptical": {
+    "shapes": {
+      "browOuterUpLeft": 1.0,
+      "browDownRight": 0.8,
+      "eyeSquintRight": 0.3,
+      "mouthLeft": 0.8,
+      "mouthSmileLeft": 0.4
+    },
+    "bones": {
+      "head": [
+        0.0,
+        0.0,
+        -4.0
+      ],
+      "eye.L": [
+        0.0,
+        8.0
+      ],
+      "eye.R": [
+        0.0,
+        8.0
+      ]
+    }
+  },
+  "angry": {
+    "shapes": {
+      "browDownLeft": 1.0,
+      "browDownRight": 1.0,
+      "noseSneerLeft": 0.8,
+      "noseSneerRight": 0.8,
+      "mouthFrownLeft": 0.7,
+      "mouthFrownRight": 0.7,
+      "eyeSquintLeft": 0.5,
+      "eyeSquintRight": 0.5
+    },
+    "bones": {
+      "head": [
+        -3.0,
+        0.0,
+        0.0
+      ],
+      "eye.L": [
+        0.0,
+        0.0
+      ],
+      "eye.R": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "sad": {
+    "shapes": {
+      "browInnerUp": 1.0,
+      "mouthFrownLeft": 1.0,
+      "mouthFrownRight": 1.0,
+      "eyeSquintLeft": 0.2,
+      "eyeSquintRight": 0.2
+    },
+    "bones": {
+      "head": [
+        -4.0,
+        0.0,
+        0.0
+      ],
+      "eye.L": [
+        -6.0,
+        0.0
+      ],
+      "eye.R": [
+        -6.0,
+        0.0
+      ]
+    }
+  },
+  "wink": {
+    "shapes": {
+      "eyeBlinkLeft": 1.0,
+      "eyeSquintLeft": 0.4,
+      "mouthSmileLeft": 0.8,
+      "mouthSmileRight": 0.3
+    },
+    "bones": {
+      "head": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "eye.L": [
+        0.0,
+        0.0
+      ],
+      "eye.R": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "thinking": {
+    "shapes": {
+      "mouthRight": 0.7,
+      "browDownRight": 0.3,
+      "browOuterUpLeft": 0.4
+    },
+    "bones": {
+      "head": [
+        3.0,
+        -3.0,
+        -4.0
+      ],
+      "eye.L": [
+        10.0,
+        -15.0
+      ],
+      "eye.R": [
+        10.0,
+        -15.0
+      ]
+    }
+  },
+  "pout": {
+    "shapes": {
+      "mouthPucker": 1.0,
+      "mouthFrownLeft": 0.8,
+      "mouthFrownRight": 0.8,
+      "browInnerUp": 1.0,
+      "cheekPuff": 0.4
+    },
+    "bones": {
+      "head": [
+        -4.0,
+        -7.0,
+        3.0
+      ],
+      "eye.L": [
+        8.0,
+        6.0
+      ],
+      "eye.R": [
+        8.0,
+        6.0
+      ]
+    }
+  }
+}
